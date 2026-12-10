@@ -1,1 +1,0 @@
-# Singularidad-aplicaci-n
